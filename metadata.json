@@ -1,0 +1,6 @@
+{
+  "name": "ToolsNovaBook",
+  "description": "Premium modern online tools platform featuring QR generator, image converter, thumbnail downloader, password generator, age calculator, PDF merger, color picker, and image compressor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
